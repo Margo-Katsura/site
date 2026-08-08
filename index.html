@@ -1,0 +1,191 @@
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksy App</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            /* Градиентный фон: от розового к белому и бледно-желтому */
+            background: linear-gradient(180deg, #fccfdf 0%, #fff0f6 40%, #f8f1ce 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Шапка */
+        header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            padding-top: 10px;
+        }
+
+        /* Стили для логотипа котика (вставьте свой путь к картинке) */
+        .logo-cat {
+            width: 120px;
+            height: auto;
+            /* Вставьте сюда ссылку на картинку кота */
+            content: url('https://i.ibb.co/Gv2qP71Q/019fcbad-ef43-7a1a-8ef6-69ff3765b24e-no-bg-preview-carve-photos.png'); 
+            /* Если у вас есть локальный файл, раскомментируйте строку ниже и удалите верхнюю: */
+            /* content: url('cat.png'); */
+        }
+
+        .brand-title {
+            font-size: 64px;
+            font-weight: 300;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            color: #0a0a0a;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        /* Основной блок с кнопками */
+        .grid-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            width: 100%;
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        .btn-circle {
+            aspect-ratio: 1 / 1;
+            width: 100%;
+            border-radius: 50%;
+            background-color: #fcfae8;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+            color: #000;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 10px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-circle:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Текстовое описание */
+        .description {
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #111;
+            max-width: 90%;
+            margin: 0 auto 50px auto;
+        }
+
+        /* Подвал */
+        footer {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10px 20px 10px;
+            margin-top: auto;
+        }
+
+        .footer-text {
+            font-size: 18px;
+            font-weight: 500;
+            color: #000;
+        }
+
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            /* Фиолетово-синий градиент */
+            background: linear-gradient(135deg, #833ab4, #5855d6);
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(88, 85, 214, 0.3);
+            transition: filter 0.2s;
+        }
+
+        .contact-btn:hover {
+            filter: brightness(1.1);
+        }
+
+        /* Адаптив для экранов шириной менее 400px */
+        @media (max-width: 400px) {
+            .brand-title { font-size: 48px; }
+            .logo-cat { width: 90px; }
+            .btn-circle { font-size: 14px; }
+            .description { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Шапка -->
+        <header>
+            <!-- Замените src в CSS на свой файл изображения кота -->
+            <img class="logo-cat" alt="Логотип котик">
+            <h1 class="brand-title">Booksy</h1>
+        </header>
+
+        <!-- Основной блок (Кнопки) -->
+        <div class="grid-buttons">
+            <!-- Замените href="#" на нужные ссылки -->
+            <a href="#" class="btn-circle">в библиотеку</a>
+            <a href="#" class="btn-circle">сочинять своё</a>
+            <a href="#" class="btn-circle">скачать книги</a>
+            <a href="https://rifme.net/" class="btn-circle">найди рифму</a>
+        </div>
+
+        <!-- Текстовый блок -->
+        <p class="description">
+            в приложении “Booksy” можно<br>
+            бесплатно читать увлекательные<br>
+            истории и стихи, искать рифму,<br>
+            сочинять своё и скачивать книги с<br>
+            сайта.
+        </p>
+
+        <!-- Подвал -->
+        <footer>
+            <span class="footer-text">мой контакт в мах:</span>
+            <!-- Замените href="#" на ссылку на ваш Telegram/Мессенджер -->
+            <a href="#" class="contact-btn">Мах</a>
+        </footer>
+
+    </div>
+
+</body>
+</html>
